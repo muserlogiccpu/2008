@@ -143,7 +143,7 @@ input.Text
 
 #Banner
 {
-	background-image: url("banner.png");
+	background-image: url("https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/banner.png");
 	/*background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/HalloweenBanner-900x72.png);*/
 	background-repeat: no-repeat;
 	border-bottom: solid 1px #000;
