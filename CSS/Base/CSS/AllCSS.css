@@ -143,8 +143,8 @@ input.Text
 
 #Banner
 {
-	background-image: url("https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/banner.png");
-	/*background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/HalloweenBanner-900x72.png);*/
+	background-image: url("https://muserlogiccpu.github.io/2008/banner.png");
+	/*background-image: url(https://muserlogiccpu.github.io/2008/images/HalloweenBanner-900x72.png);*/
 	background-repeat: no-repeat;
 	border-bottom: solid 1px #000;
 	border-left: solid 1px #000;
@@ -823,52 +823,52 @@ a.BannerText:hover
 
 #BadgesContainer #CommunityBadges .Legend #Administrator
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Administrator-75x75.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Administrator-75x75.png);
 }
 
 #BadgesContainer #CommunityBadges .Legend #ForumModerator
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/ForumModerator-75x75.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/ForumModerator-75x75.png);
 }
 
 #BadgesContainer #CommunityBadges .Legend #ImageModerator
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/ImageModerator-75x75.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/ImageModerator-75x75.png);
 }
 
 #BadgesContainer #FriendshipBadges .Legend #Friendship
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Friendship-75x75.jpg);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Friendship-75x75.jpg);
 }
 
 #BadgesContainer #FriendshipBadges .Legend #Inviter
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Inviter-75x75.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Inviter-75x75.png);
 }
 
 #BadgesContainer #CombatBadges .Legend #CombatInitiation
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/CombatInitiation-75x75.jpg);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/CombatInitiation-75x75.jpg);
 }
 
 #BadgesContainer #CombatBadges .Legend #Warrior
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Warrior-75x75.jpg);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Warrior-75x75.jpg);
 }
 
 #BadgesContainer #CombatBadges .Legend #Bloxxer
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Bloxxer-75x75.jpg);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Bloxxer-75x75.jpg);
 }
 
 #BadgesContainer #VisitsBadges .Legend #Homestead
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Homestead-70x75.jpg);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Homestead-70x75.jpg);
 }
 
 #BadgesContainer #VisitsBadges .Legend #Bricksmith
 {
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/Badges/Bricksmith-54x75.jpg);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/Badges/Bricksmith-54x75.jpg);
 }
 
 #BadgesContainer .AccordionHeader,
@@ -3703,27 +3703,27 @@ dt
 
 #WhyJoin #MembershipBenefits #Benefit_MultiplePlaces
 {	
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/MultiplePlacesBullet.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/MultiplePlacesBullet.png);
 }
 
 #WhyJoin #MembershipBenefits #Benefit_RobuxAllowance
 {	
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/AllowanceBullet.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/AllowanceBullet.png);
 }
 
 #WhyJoin #MembershipBenefits #Benefit_SellContent
 {	
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/SellBullet.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/SellBullet.png);
 }
 
 #WhyJoin #MembershipBenefits #Benefit_SuppressAds
 {	
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/AdSuppressionBullet.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/AdSuppressionBullet.png);
 }
 
 #WhyJoin #MembershipBenefits #Benefit_ExclusiveHat
 {	
-	background-image: url(https://raw.githubusercontent.com/muserlogiccpu/2008/refs/heads/main/images/HardHatBullet.png);
+	background-image: url(https://muserlogiccpu.github.io/2008/images/HardHatBullet.png);
 }
 
 #Cancellation
